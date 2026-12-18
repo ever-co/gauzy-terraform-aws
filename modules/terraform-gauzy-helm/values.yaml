@@ -8,7 +8,7 @@ webapp:
     cloudName: "dv6ezkfxg"
 
   googleMap:
-    apiKey: "AIzaSyCJmnKzgTSq5Pc93HXar5bZrdmANTwtSIo"
+    apiKey: "" # your own Google Maps browser key
     defaultLatitude: "42.6459136"
     defaultLongitude: "23.3332736"
 
